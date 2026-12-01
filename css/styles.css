@@ -17,15 +17,18 @@ body {
 
 nav ul {
     display:flex;
-    max-width: 200px; 
-    margin: 0 auto;
+    background-color:#595959;
     justify-content: space-evenly;
+    font-size: 1.25rem;
+    font-weight: 500;
+    padding: 12px 24px;
     text-decoration: none;
+    cursor: pointer;
 }
 
-nav li {
-    padding: 1rem;
-    list-style-type: none;
+.nav {
+    color:#ffffff;
+    text-decoration: none;
 }
 
 
@@ -46,12 +49,49 @@ p {
 
 fieldset {
     margin: 1rem 0;
-}
-
-label {
     padding: 3rem;
 }
 
-input {
-    margin: .75rem;
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"] {
+    border: 1px solid #cccccc;
+    padding: .75rem 1rem;
+    font-size: 1rem;
+    font-family: inherit;
+    width: 100%;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="number"]:focus {
+    border-color: #0066cc;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.2);
+}
+
+.button-link {
+    display: inline-block;
+    font-size: 1.25rem;
+    font-weight: 500;
+    padding: 12px 24px;
+    background-color: #0066cc;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button-link:hover {
+    background-color: #004499;
+}
+
+.button-link:focus {
+    outline: 2px solid #004499;
+    outline-offset: 2px;
+}
+
+.button-link:active {
+    background-color: #002244;
 }

@@ -35,7 +35,7 @@
                     <fieldset>
                         <legend>Contact Information</legend>
                         <label for="req-name" >Name</label>
-                        <input placeholder="Enter name" name="req-name" required>
+                        <input type="text" placeholder="Enter name" name="req-name" required>
                         <br>
                         <label for="email">Email</label>
                         <input type="email" placeholder="jane@example.com" name="email" required>
@@ -52,26 +52,16 @@
                             <option value="foster">Fostering</option>
                             <option value="volunteer">Volunteering</option>
                         </select>
-                    </fieldset>
-
-                    <fieldset>
-                        <legend>Contact Preferences</legend>
-                        <label for="contactEmail">Email Address:</label>
-                        <input type="email" id="contactEmail" name="contactEmail">
-                        <br>
-                        <label for="contactPhone">Phone Number:</label>
-                        <input type="tel" id="contactPhone" name="contactPhone">
-                        <br>
                         <p>Preferred Method:</p>
                         <!-- radio buttons -->
-                        <label>
-                        <input type="radio" name="contactMethod" value="email"> Email
+                        <label>Email
+                        <input type="radio" name="contactMethod" value="email"> 
                         </label>
-                        <label>
-                        <input type="radio" name="contactMethod" value="phone"> Phone
+                        <label>Phone
+                        <input type="radio" name="contactMethod" value="phone"> 
                         </label>
-                        <label>
-                        <input type="radio" name="contactMethod" value="text"> Text
+                        <label>Text
+                        <input type="radio" name="contactMethod" value="text"> 
                         </label>
                         <br>
                         <label for="preferredTime">Best time to reach you:</label>
@@ -229,8 +219,8 @@
                             maxlength="1000">
                         </textarea>  
                     </div>
-                    <button type="submit">Submit</button>
-                    <button type="reset">Reset</button>
+                    <button class="button-link" type="submit">Submit</button>
+                    <button class="button-link" type="reset">Reset</button>
                 </form>
             </section>     
     </main>
