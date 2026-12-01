@@ -1,4 +1,57 @@
+
+.dm-sans-font {
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+html {
+    font-family: "DM Sans", sans-serif;
+}
+
 body {
     color: #595959;
     background-color: #ffffff;
+}
+
+nav ul {
+    display:flex;
+    max-width: 200px; 
+    margin: 0 auto;
+    justify-content: space-evenly;
+    text-decoration: none;
+}
+
+nav li {
+    padding: 1rem;
+    list-style-type: none;
+}
+
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+section {
+
+padding: 1.5rem;
+
+}
+
+p {
+    margin: 1rem 0;
+}
+
+fieldset {
+    margin: 1rem 0;
+}
+
+label {
+    padding: 3rem;
+}
+
+input {
+    margin: .75rem;
 }
