@@ -10,12 +10,25 @@ html {
     font-family: "DM Sans", sans-serif;
 }
 
+header div {
+    display:flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+header h1 {
+    margin-left:2rem;
+}
+
 body {
     color: #595959;
     background-color: #ffffff;
 }
 
+
 nav ul {
+    display: flex;
+    justify-content: end;
     font-size: 1.25rem;
     font-weight: 500;
     padding: 12px 24px;
@@ -24,7 +37,6 @@ nav ul {
 
 .nav-link {
     display:flex;
-    
     justify-content: space-evenly;
     padding: 10px 20px;
     text-decoration: none;
