@@ -187,3 +187,11 @@ button:active {
 .button-reset:active {
     background-color: #38040e;
 }
+
+.table-check {
+    display:block;
+}
+
+.question {
+    font-weight: 600;
+}
