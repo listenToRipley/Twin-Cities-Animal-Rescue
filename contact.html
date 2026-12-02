@@ -108,53 +108,56 @@
                             <option value="other">Other</option>
                             </select>
                         </div>
-                        <p>Are you interested in adopting a bonded pair of pets?</p>
-                        <label>
-                        <input type="radio" name="bonded" value="yes"> Yes
-                        </label>
-                        <label>
-                        <input type="radio" name="bonded" value="No"> No
-                        </label>
+                        <div>
+                            <p>Are you interested in adopting a bonded pair of pets?</p>
+                            <label>Yes
+                            <input type="radio" name="bonded" value="yes">
+                            </label>
+                            <label>No
+                            <input type="radio" name="bonded" value="No"> 
+                            </label>
+                        </div>
                         <br>
                     </fieldset>
                     <hr>
                     <fieldset id="foster-info">
                         <legend>Foster Details</legend>
-                        <div>
+                        <div >
                             <p>Will you be able to attend an in-person 2-hour orientation?</p>
-                            <label>
-                            <input type="radio" name="orientation" value="yes"> Yes
+                            <label>Yes
+                            <input type="radio" name="bonded" value="yes">
                             </label>
-                            <label>
-                            <input type="radio" name="orientation" value="No"> No
+                            <label>No
+                            <input type="radio" name="bonded" value="No"> 
                             </label>
                         </div>
                         <div>
                             <p>Are you interested in fostering a kitten still on formula? (<em>These kitten require additional care and regular feedings</em>)</p>
                         
-                            <label><input type="radio" name="bottle-baby" value="yes"> Yes</label>
-                            <label><input type="radio" name="bottle-baby" value="No"> No</label>
+                            <label>Yes<input type="radio" name="bottle-baby" value="yes"></label>
+                            <label>No<input type="radio" name="bottle-baby" value="No"></label>
                         </div>
                         <div>
                             <p id="foster-type">Which types of animals would be available to foster?</p>
-                            <label><input type="checkbox" name="foster-type" value="bird">Bird</input></label>
-                            <label><input type="checkbox" name="foster-type" value="cat">Cat</input></label>
-                            <label><input type="checkbox" name="foster-type" value="dog">Dog</input></label>
-                            <label><input type="checkbox" name="foster-type" value="guinea-pig">Guinea Pig</input></label>
-                            <label><input type="checkbox" name="foster-type" value="rabbit">Rabbit</input> </label>
-                            <label><input type="checkbox" name="foster-type" value="other">Other</input></label>
+                            <label>Bird<input type="checkbox" name="foster-type" value="bird"></input></label>
+                            <label>Cat<input type="checkbox" name="foster-type" value="cat"></input></label>
+                            <label>Dog<input type="checkbox" name="foster-type" value="dog"></input></label>
+                            <label>Guinea Pig<input type="checkbox" name="foster-type" value="guinea-pig"></input></label>
+                            <label>Rabbit<input type="checkbox" name="foster-type" value="rabbit"></input> </label>
+                            <label>Other<input type="checkbox" name="foster-type" value="other"></input>
+                                <input type="text" name="foster-type" id="other-pet"></label>
                         </div>
                         <div>
                             <p id="foster-type">Which day/s would be best for a home visit?</p>
                             <!---Would like to add a select all button in the future-->
                             <p><em>ALL</em> foster arrangements require a home inspection before any animals can be placed in your care.</p>
-                            <label><input type="checkbox" name="inspect-day" value="monday">Monday</input></label>
-                            <label><input type="checkbox" name="inspect-day" value="tuesday">Tuesday</input></label>
-                            <label><input type="checkbox" name="inspect-day" value="wednesday">Wednesday</input></label>
-                            <label><input type="checkbox" name="inspect-day" value="thursday">Thursday</input></label>
-                            <label><input type="checkbox" name="inspect-day" value="friday">Friday</input> </label>
-                            <label><input type="checkbox" name="inspect-day" value="saturday">Saturday</input></label>
-                            <label><input type="checkbox" name="inspect-day" value="sunday">Sunday</input></label>
+                            <label>Monday<input type="checkbox" name="inspect-day" value="monday"></input></label>
+                            <label>Tuesday<input type="checkbox" name="inspect-day" value="tuesday"></input></label>
+                            <label>Wednesday<input type="checkbox" name="inspect-day" value="wednesday"></input></label>
+                            <label>Thursday<input type="checkbox" name="inspect-day" value="thursday"></input></label>
+                            <label>Friday<input type="checkbox" name="inspect-day" value="friday"></input> </label>
+                            <label>Saturday<input type="checkbox" name="inspect-day" value="saturday"></input></label>
+                            <label>Sunday<input type="checkbox" name="inspect-day" value="sunday"></input></label>
                         </div>
                     </fieldset>
                     <br>
@@ -162,48 +165,49 @@
                         <legend>Volunteer Details</legend>
                         <div id="volunteer-work">
                             <p id="volunteer-type">Which types of animals are you interested in working with?</p>
-                            <label><input type="checkbox" name="volunteer-type" value="bird">Bird</input></label>
-                            <label><input type="checkbox" name="volunteer-type" value="cat">Cat</input></label>
-                            <label><input type="checkbox" name="volunteer-type" value="dog">Dog</input></label>
-                            <label><input type="checkbox" name="volunteer-type" value="guinea-pig">Guinea Pig</input></label>
-                            <label><input type="checkbox" name="volunteer-type" value="rabbit">Rabbit</input> </label>
-                            <label><input type="checkbox" name="volunteer-type" value="other">Other</input></label>
+                            <label>Bird<input type="checkbox" name="volunteer-type" value="bird"></input></label>
+                            <label>Cat<input type="checkbox" name="volunteer-type" value="cat"></input></label>
+                            <label>Dog<input type="checkbox" name="volunteer-type" value="dog"></input></label>
+                            <label>Guinea Pig<input type="checkbox" name="volunteer-type" value="guinea-pig"></input></label>
+                            <label>Rabbit<input type="checkbox" name="volunteer-type" value="rabbit"></input> </label>
+                            <label>Other<input type="checkbox" name="volunteer-type" value="other"></input>
+                                <input type="text" name="volunteer-type" id="other-volunteer"></label>
                             <br>
                             <label for="experience">Do you have any experience working with the animals you have selected?</label>
                             <textarea  name="experience" required minlength="20" maxlength="1000">
                             </textarea>
                             <br>
-                            < p> Are there any particular positions you'd be interested in?</p>
+                            <p> Are there any particular positions you'd be interested in?</p>
                             <p>If you need details on what some of these positions entail, <a href="services.html">review our services page.</a></p>
-                            <label><input type="checkbox" name="position" value="care">Animal Care Assistant</input></label>
-                            <label><input type="checkbox" name="position" value="social">Socialization</input></label>
-                            <label><input type="checkbox" name="position" value="adopt-sup">Adoption Support</input></label>
-                            <label><input type="checkbox" name="position" value="event">Events and Fundraising</input></label>
-                            <label><input type="checkbox" name="position" value="admin">Administrative Support</input></label>
-                            <label><input type="checkbox" name="position" value="outreach">Photography and Outreach</input></label>
+                            <label>Animal Care Assistant<input type="checkbox" name="position" value="care"></input></label>
+                            <label>Socialization<input type="checkbox" name="position" value="social"></input></label>
+                            <label>Adoption Support<input type="checkbox" name="position" value="adopt-sup"></input></label>
+                            <label>Events and Fundraising<input type="checkbox" name="position" value="event"></input></label>
+                            <label>Administrative Support<input type="checkbox" name="position" value="admin"></input></label>
+                            <label>Photography and Outreach<input type="checkbox" name="position" value="outreach"></input></label>
                             <br>
                             <p>Are you able to lift over 50lbs?</p>
-                            <label><input type="radio" name="lifting" value="yes"> Yes</label>
-                            <label><input type="radio" name="lifting" value="No"> No</label>
+                            <label>Yes<input type="radio" name="lifting" value="yes"></label>
+                            <label>No<input type="radio" name="lifting" value="No"></label>
                         </div>
                         <div id="volunteer-available">
                             <p id="volunteer-days">Which day/s would you be available for volunteering?</p>
-                            <label><input type="checkbox" name="volunteer-day" value="monday">Monday</input></label>
-                            <label><input type="checkbox" name="volunteer-day" value="tuesday">Tuesday</input></label>
-                            <label><input type="checkbox" name="volunteer-day" value="wednesday">Wednesday</input></label>
-                            <label><input type="checkbox" name="volunteer-day" value="thursday">Thursday</input></label>
-                            <label><input type="checkbox" name="volunteer-day" value="friday">Friday</input> </label>
-                            <label><input type="checkbox" name="volunteer-day" value="saturday">Saturday</input></label>
-                            <label><input type="checkbox" name="volunteer-day" value="sunday">Sunday</input></label>
+                            <label>Monday<input type="checkbox" name="volunteer-day" value="monday"></input></label>
+                            <label>Tuesday<input type="checkbox" name="volunteer-day" value="tuesday"></input></label>
+                            <label>Wednesday<input type="checkbox" name="volunteer-day" value="wednesday"></input></label>
+                            <label>Thursday<input type="checkbox" name="volunteer-day" value="thursday"></input></label>
+                            <label>Friday<input type="checkbox" name="volunteer-day" value="friday"></input> </label>
+                            <label>Saturday<input type="checkbox" name="volunteer-day" value="saturday"></input></label>
+                            <label>Sunday<input type="checkbox" name="volunteer-day" value="sunday"></input></label>
                             <br>
                             <p id="volunteer-times">Which time slot would you be available to?</p>
-                            <label><input type="checkbox" name="volunteer-time" value="day">Day (8AM-8PM)</input></label>
-                            <label><input type="checkbox" name="volunteer-time" value="morning">Morning (8AM-12PM)</input></label>
-                            <label><input type="checkbox" name="volunteer-time" value="afternoon">Afternoon (12-5PM)</input></label>
-                            <label><input type="checkbox" name="volunteer-time" value="evening">Evening (5-8PM)</input></label>
-                            <label><input type="checkbox" name="volunteer-time" value="late-evening">Late Evening (8PM-12AM)</input></label>
-                            <label><input type="checkbox" name="volunteer-time" value="overnight">Overnight (12-8AM)</input></label>
-                            <label><input type="checkbox" name="volunteer-time" value="early-morning">Early Morning (12AM-8AM)</input></label>
+                            <label>Day (8AM-8PM)<input type="checkbox" name="volunteer-time" value="day"></input></label>
+                            <label>Morning (8AM-12PM)<input type="checkbox" name="volunteer-time" value="morning"></input></label>
+                            <label>Afternoon (12-5PM)<input type="checkbox" name="volunteer-time" value="afternoon"></input></label>
+                            <label>Evening (5-8PM)<input type="checkbox" name="volunteer-time" value="evening"></input></label>
+                            <label>Late Evening (8PM-12AM)<input type="checkbox" name="volunteer-time" value="late-evening"></input></label>
+                            <label>Overnight (12-8AM)<input type="checkbox" name="volunteer-time" value="overnight"></input></label>
+                            <label>Early Morning (12AM-8AM)<input type="checkbox" name="volunteer-time" value="early-morning"></input></label>
                         
                         </div>
                     </fieldset>
