@@ -1,3 +1,9 @@
+/* Boiler plate */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
 /* Font default */
 .dm-sans-font {
     font-family: "DM Sans", sans-serif;
@@ -28,6 +34,14 @@ body {
     color: #595959;
     background-color: #ffffff;
 }
+
+/* Desktop: 1024px and up */
+/* @media (min-width: 1024px) {
+    body {
+        max-width: 960px;
+    }
+} */
+
 
 h2 {
     font-size:2.5rem;
@@ -108,6 +122,13 @@ nav ul {
     color: white;
 }
 
+/* Tablet: 768px and up */
+@media (min-width: 768px) {
+    nav {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
 
 /* Forms */
 fieldset {
